@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hen Maze Game</title> 
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- start screen -->
+         <div id="start" class="screen active">
+            <h2>Hen Maze Game</h2>
+            <p> A hen is searching for the route to go to the farm house to meet it's chick </p>
+            <button onclick="startGame()">Let's Play</button>
+         </div>
+
+         <!-- Game screen -->
+          <div id="game" class="screen">
+            <h3>Help the Hen find the Farm</h3>
+            <p>Use arrow Keys</p>
+            <div id="maze" class="maze"></div>
+          </div>
+
+          <!-- Win Screen -->
+           <div id="win" class="screen">
+           <h2>Congratulations!</h2>
+           <p>The hen met her chick</p>
+           <button onclick="playAgain()">Play Again</button>
+           </div>
+
+           <script src="script.js"></script>
+    </body>
+
+</html>
